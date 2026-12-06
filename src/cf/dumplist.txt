@@ -1,0 +1,2 @@
+﻿New: CommonModule.ОбщийМодуль
+Modified: Configuration.ДемонстрационноеПриложение

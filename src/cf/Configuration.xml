@@ -405,6 +405,7 @@
 			<CommonModule>УведомленияСервер</CommonModule>
 			<CommonModule>ВходящийЗапросПоделитьсяКлиент</CommonModule>
 			<CommonModule>API_ОписанияТоваров</CommonModule>
+			<CommonModule>ОбщийМодуль</CommonModule>
 			<ExchangePlan>Мобильные</ExchangePlan>
 			<XDTOPackage>ОбменСМобильнымУстройством</XDTOPackage>
 			<WebService>MAExchange</WebService>
