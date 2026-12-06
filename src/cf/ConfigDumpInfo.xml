@@ -281,7 +281,6 @@
 		<Metadata name="CommonModule.ОбменМобильныеОбщее.Module" id="0461c9de-78af-4260-80e4-5a4dbe21d776.0" configVersion="64aa99b36491034ea3ab27a3c9da71a700000000"/>
 		<Metadata name="CommonModule.ОбменМобильныеПереопределяемый" id="d5044ff2-0652-47f2-a7cd-bdec7f2242e3" configVersion="01ef91c61a867f458736471eafebc6c500000000"/>
 		<Metadata name="CommonModule.ОбменМобильныеПереопределяемый.Module" id="d5044ff2-0652-47f2-a7cd-bdec7f2242e3.0" configVersion="0e1eabd4c6340b4ca2d73e452925670d00000000"/>
-		<Metadata name="CommonModule.ОбщийМодуль" id="37b5e525-4bd8-4506-8670-cc5b9f9c4f71" configVersion="4b2811cd15636e4fb0f7be6f1d8d94cb00000000"/>
 		<Metadata name="CommonModule.Пользователи" id="4c92bad2-8ff3-456e-a0f8-540f80fff9f0" configVersion="594a38799a4e5c4ca957132d1dede5ce00000000"/>
 		<Metadata name="CommonModule.Пользователи.Module" id="4c92bad2-8ff3-456e-a0f8-540f80fff9f0.0" configVersion="be12cdca4915ec49901c822b39dd8e3d00000000"/>
 		<Metadata name="CommonModule.РаботаСИсториейДанных" id="199a7bc2-8112-446f-93d9-0977abcae503" configVersion="7c61eab03763e04d8f3219602885d5fc00000000"/>
@@ -360,7 +359,7 @@
 		<Metadata name="CommonTemplate.КомпонентаПечатиШтрихкодовWindows32.Template" id="a0478cfc-4d22-451f-b62a-66e247ce4c49.0" configVersion="0866fdb0ef224d4095380d6120e6419600000000"/>
 		<Metadata name="CommonTemplate.КомпонентаПечатиШтрихкодовWindows64" id="87438695-fa9a-432e-b5d2-84cc06e9ff6d" configVersion="d0c885bf555cb14dbec08caaeb2b4d6300000000"/>
 		<Metadata name="CommonTemplate.КомпонентаПечатиШтрихкодовWindows64.Template" id="87438695-fa9a-432e-b5d2-84cc06e9ff6d.0" configVersion="d7223ec0730b024fabe55eb78e23e62b00000000"/>
-		<Metadata name="Configuration.ДемонстрационноеПриложение" id="a3a9949e-f1f0-4b3a-821f-a85a9fb2fb3c" configVersion="b440391e3f404e40b36e09127924759700000000"/>
+		<Metadata name="Configuration.ДемонстрационноеПриложение" id="a3a9949e-f1f0-4b3a-821f-a85a9fb2fb3c" configVersion="955bec154e9af04ea4745d0ab63a00f300000000"/>
 		<Metadata name="Configuration.ДемонстрационноеПриложение.ClientApplicationInterface" id="71dad3e5-411e-4faa-9358-8eccdce47784.b" configVersion="d96a89fa0dd91449add074b50c7bb49e00000000"/>
 		<Metadata name="Configuration.ДемонстрационноеПриложение.CommandInterface" id="71dad3e5-411e-4faa-9358-8eccdce47784.a" configVersion="937da7c0526f174da5bd3ef9e8aa7f3e00000000"/>
 		<Metadata name="Configuration.ДемонстрационноеПриложение.Help" id="71dad3e5-411e-4faa-9358-8eccdce47784.3" configVersion="a988dfd6d4858446935d996bd80f150d00000000"/>
