@@ -24,12 +24,12 @@
   "repositories": [
     {
       "name": "otus",
-      "path": "tcp://dbn-1c:1642/otus-storage",
+      "path": "tcp://dbn-1c:1642/learn-jenkins",
       "dir": "./src/cf",
       "temp-dir": "",
       "v8version": "8.3.27.2342",
       "plugins-config": {
-        "URL": "http://192.168.201.130:3000/vm/JenkinsExample.git"
+        "URL": "http://lxc-gitea:3000/vm/learn-jenkins.git"
       }
     }
   ]
